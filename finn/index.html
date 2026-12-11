@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FINN — CMP postMessage PoC</title>
+<style>
+  :root { --bg:#ffffff; --text:#111111; --muted:#6b7280; --line:#e5e7eb; --accent:#0b63ce; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:860px; margin:0 auto; padding:48px 20px 80px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:18px; margin-bottom:26px; }
+  h1 { font-size:22px; font-weight:600; margin:0 0 6px; letter-spacing:-.01em; }
+  .meta { color:var(--muted); font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; margin:0; }
+  table { width:100%; border-collapse:collapse; }
+  th { text-align:left; font-weight:500; color:var(--muted); width:150px; padding:14px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+  td { padding:14px 0; border-bottom:1px solid var(--line); }
+  a { color:var(--accent); text-decoration:none; font-weight:500; }
+  a:hover { text-decoration:underline; }
+  td .meta { margin-top:2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>FINN</h1>
+    <p class="meta">CMP notice postMessage → iframe_url javascript:</p>
+  </header>
+
+  <table>
+    <tr>
+      <th>Read</th>
+      <td>
+        <a href="read-pii/">/read-pii/</a>
+        <div class="meta">GET /job/profile/your-cv.data</div>
+      </td>
+    </tr>
+    <tr>
+      <th>Update</th>
+      <td>
+        <a href="update-name/">/update-name/</a>
+        <div class="meta">POST /job/profile/your-cv/personal-details.data</div>
+      </td>
+    </tr>
+  </table>
+</div>
+</body>
+</html>
